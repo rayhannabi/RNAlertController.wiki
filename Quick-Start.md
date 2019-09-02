@@ -10,7 +10,8 @@ RNAlertController(title: "Message", message: "Server time out")
 ```
 #### Objective-C
 ```objc
-RNAlertController *alert = [[RNAlertController alloc] initWithTitle:@"Message" message:@"Server time out"];
+RNAlertController *alert = [[RNAlertController alloc] initWithTitle:@"Message"
+                                                            message:@"Server time out"];
 [alert addOkButton];
 [alert presentOn:nil completion:nil];
 ```
