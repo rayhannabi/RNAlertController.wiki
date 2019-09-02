@@ -1,4 +1,3 @@
-Welcome to the RNAlertController wiki!
+###  Welcome to the RNAlertController wiki!
 
-### Table of Contents
-* [Quick Start](quick-start)
+This wiki contains additional development information and links to documentation. For all code-related documentation, please refer to the bundled documentation in repository or download. To quickly integrate, read the README.md file.
